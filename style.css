@@ -1,0 +1,83 @@
+img {
+    width: 300px;
+    max-width: 100%;
+    height:auto;
+}
+p {
+    color:hsla(80, 40%, 50%, 0.4);
+}
+p {font-variant: small-caps;}
+.container {
+    display: flex;
+    flex-direction:column-reverse;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    min-height: 100vh;
+}
+body {
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    font-family: franklin gothic medium, sans-serif;
+    background-color: beige;
+    color: #332;
+}
+
+.card {
+    background-color: #171614;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+    max-width: 450px;
+}
+.myhobbies {
+    list-style-type:armenian;
+    padding: 0;
+    margin: 20px 0;
+}
+
+ul {
+    list-style-position: inside;
+    padding-left: 0;
+}
+.links {
+    display: flex;
+    justify-content: center;
+    margin-top: 21px;
+    gap: 10px;
+}
+
+img {
+    transition: transform 0.5s ease;
+}
+
+img: hover {
+    transform: rotate(5deg)scale(1.1);
+}
+
+details {
+    background-color: aliceblue;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+summary {
+    font-weight: bold;
+    color:#171614
+}
+
+footer {
+    font-size: 1rem;
+    margin-top: 20px;
+    color: rgb(7, 39, 70)
+}
+
+.music-player {
+    margin-top: 20px;
+}
+
+audio {
+    width: 100%;
+    height: 40px;
+}
